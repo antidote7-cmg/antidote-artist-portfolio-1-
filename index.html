@@ -24,13 +24,14 @@
     .about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:70px;align-items:center}.about-mark{min-height:350px;border:1px solid #6f592d;display:grid;place-items:center;background:linear-gradient(145deg,#211b10,#0c0c0c);color:var(--gold);font-size:clamp(5rem,15vw,11rem);font-weight:900;letter-spacing:-.1em}
     .bodycopy{color:#bcb8b0;line-height:1.9}.genre{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.genre span{border:1px solid #5d4b2b;padding:9px 13px;color:var(--gold2);font-size:.75rem;letter-spacing:.08em}
     .music{background:#111}.music-panel{border:1px solid #40351f;padding:34px;display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.music-panel h3{font-size:2rem;margin:8px 0}.music-panel p{color:var(--muted);margin:0}
+    .epk{background:linear-gradient(145deg,#17130c,#0b0b0b)}.epk-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}.epk-card{border:1px solid #514126;padding:28px;background:#ffffff05}.epk-card h3{color:var(--gold2);font-size:1.15rem;margin:0 0 14px}.epk-card p,.epk-card li{color:#bcb8b0;line-height:1.8}.epk-card ul{padding-left:20px;margin:8px 0}.epk-facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}.epk-fact{border-top:1px solid #514126;padding-top:12px}.epk-fact strong{display:block;color:#f6f3ec;margin-bottom:6px}.epk-fact span{color:#aaa;font-size:.9rem}
     .social{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.social a{border-bottom:1px solid #6f592d;padding:0 0 8px;color:#ddd;font-size:.9rem}
     footer{border-top:1px solid #ffffff20;padding:30px 0;color:#85817a;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:700px){.navlinks{gap:12px;font-size:.66rem}.about-grid{grid-template-columns:1fr;gap:35px}.hero{min-height:670px}.about-mark{min-height:220px}section{padding:75px 0}}
+    @media(max-width:700px){.navlinks{gap:12px;font-size:.66rem}.about-grid,.epk-grid{grid-template-columns:1fr;gap:35px}.hero{min-height:670px}.about-mark{min-height:220px}.epk-facts{grid-template-columns:1fr 1fr}section{padding:75px 0}}
   </style>
 </head>
 <body>
-  <header><div class="wrap"><nav><a class="brand" href="#home">ANTI<span>DOTE</span></a><div class="navlinks"><a href="#about">About</a><a href="#music">Music</a><a href="#connect">Connect</a></div></nav></div></header>
+  <header><div class="wrap"><nav><a class="brand" href="#home">ANTI<span>DOTE</span></a><div class="navlinks"><a href="#about">About</a><a href="#music">Music</a><a href="#epk">EPK</a><a href="#connect">Connect</a></div></nav></div></header>
   <main>
     <section class="hero" id="home"><div class="wrap">
       <div class="eyebrow">Ghanaian Independent Artist</div>
@@ -47,6 +48,30 @@
     <section class="music" id="music"><div class="wrap"><div class="section-tag">Listen & discover</div><h2 class="section-title">The music.</h2>
       <div class="music-panel"><div><div class="section-tag">Featured release</div><h3>On De Low</h3><p>ANTIDOTE — music from the journey.</p></div><span class="btn">More music coming soon</span></div>
       <p class="bodycopy">Official streaming and video links will be added here as they are confirmed.</p>
+    </div></section>
+    <section class="epk" id="epk"><div class="wrap">
+      <div class="section-tag">Electronic Press Kit</div><h2 class="section-title">ANTIDOTE GH.<br>Artist profile.</h2>
+      <div class="epk-grid">
+        <div class="epk-card"><h3>Artist biography</h3>
+          <p>ANTIDOTE GH is an emerging independent artiste from Ghana, building a sound across Afrobeats, Hip-hop and Dancehall. With a creative identity shaped by ambition, self-expression and a global outlook, ANTIDOTE is working to connect Ghanaian music and listeners around the world.</p>
+          <p>His journey is centred on original music, artistic growth and taking his sound beyond borders. “On De Low” is one of the releases in his growing catalogue.</p>
+        </div>
+        <div class="epk-card"><h3>Artist at a glance</h3>
+          <div class="epk-facts">
+            <div class="epk-fact"><strong>Artist</strong><span>ANTIDOTE / ANTIDOTE GH</span></div>
+            <div class="epk-fact"><strong>Based in</strong><span>Ghana</span></div>
+            <div class="epk-fact"><strong>Genres</strong><span>Afrobeats · Hip-hop · Dancehall</span></div>
+            <div class="epk-fact"><strong>Featured release</strong><span>On De Low</span></div>
+          </div>
+        </div>
+        <div class="epk-card"><h3>Music & artistic direction</h3>
+          <p>ANTIDOTE’s musical direction brings together the rhythm of Afrobeats, the expression of Hip-hop and the energy of Dancehall. The focus is on developing a distinct sound and building a lasting connection with audiences.</p>
+        </div>
+        <div class="epk-card"><h3>Official online presence</h3>
+          <ul><li>Instagram: @lord_antidote</li><li>TikTok: @lordantidote7</li><li>X: @antidotegh07</li></ul>
+          <p>For bookings, interviews and collaborations, please use the official contact details when published.</p>
+        </div>
+      </div>
     </div></section>
     <section id="connect"><div class="wrap"><div class="section-tag">Stay connected</div><h2 class="section-title">Follow ANTIDOTE.</h2><p class="bodycopy">Be part of the journey. Follow the official pages for music, updates and new releases.</p>
       <div class="social"><a href="https://www.instagram.com/lord_antidote/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@lordantidote7" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://x.com/antidotegh07" target="_blank" rel="noopener noreferrer">X ↗</a></div>
