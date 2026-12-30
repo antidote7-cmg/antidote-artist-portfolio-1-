@@ -38,8 +38,12 @@ For a local web server, run `python -m http.server 8000` from the repository fol
 ├── assets/
 │   ├── css/
 │   │   └── styles.css
+│   ├── images/
+│   │   └── favicon.svg
 │   └── js/
 │       └── main.js
+├── robots.txt
+├── sitemap.xml
 └── README.md
 ```
 
