@@ -4,81 +4,104 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="ANTIDOTE GH — Ghanaian independent artist blending Afrobeats, Hip-hop and Dancehall.">
+  <meta name="description" content="ANTIDOTE GH — Ghanaian independent artist. Explore the music, artist biography, genres and booking information.">
   <title>ANTIDOTE GH | Official Artist Website</title>
   <style>
-    :root{--gold:#d6ad55;--gold2:#f0d58e;--ink:#090909;--muted:#aaa}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:#f6f3ec;font-family:Arial,Helvetica,sans-serif}
+    :root{--gold:#d6ad55;--gold2:#f0d58e;--ink:#090909;--muted:#aaa;--panel:#12110e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--ink);color:#f6f3ec;font-family:Arial,Helvetica,sans-serif}
     a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
     header{position:absolute;top:0;left:0;width:100%;z-index:2;border-bottom:1px solid #ffffff20}
-    nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:1.35rem;font-weight:900;letter-spacing:.16em}.brand span{color:var(--gold)}
-    .navlinks{display:flex;gap:28px;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;color:#ddd}.navlinks a:hover,.social a:hover{color:var(--gold)}
+    nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:900;letter-spacing:.16em;white-space:nowrap}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:25px;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#ddd}.navlinks a:hover,.social a:hover{color:var(--gold)}
     .hero{min-height:740px;display:grid;align-items:center;padding:130px 0 90px;background:radial-gradient(ellipse at 75% 45%,#5a421c55 0,transparent 40%),linear-gradient(115deg,#080808 45%,#17130c 100%);position:relative;overflow:hidden}
     .hero:after{content:"A";position:absolute;right:4%;bottom:-.28em;font-size:clamp(22rem,55vw,48rem);font-weight:900;line-height:1;color:#ffffff08;pointer-events:none}
-    .eyebrow{color:var(--gold);letter-spacing:.35em;text-transform:uppercase;font-size:.75rem;font-weight:bold}
+    .eyebrow,.section-tag{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;font-weight:bold}
     h1{font-size:clamp(4rem,12vw,9.5rem);line-height:.82;letter-spacing:-.07em;margin:25px 0 24px;font-weight:900}
     h1 span{display:block;color:var(--gold);letter-spacing:-.055em}
-    .intro{max-width:560px;color:#c9c5bc;line-height:1.8;font-size:1.05rem}
-    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{padding:15px 24px;border:1px solid var(--gold);font-size:.78rem;font-weight:bold;letter-spacing:.13em;text-transform:uppercase}.btn.primary{background:var(--gold);color:#111}.btn:hover{background:var(--gold2);color:#111}
-    section{padding:100px 0}.section-tag{color:var(--gold);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase}.section-title{font-size:clamp(2.5rem,6vw,4.5rem);margin:14px 0 28px;letter-spacing:-.05em}
-    .about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:70px;align-items:center}.about-mark{min-height:350px;border:1px solid #6f592d;display:grid;place-items:center;background:linear-gradient(145deg,#211b10,#0c0c0c);color:var(--gold);font-size:clamp(5rem,15vw,11rem);font-weight:900;letter-spacing:-.1em}
-    .bodycopy{color:#bcb8b0;line-height:1.9}.genre{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.genre span{border:1px solid #5d4b2b;padding:9px 13px;color:var(--gold2);font-size:.75rem;letter-spacing:.08em}
-    .music{background:#111}.music-panel{border:1px solid #40351f;padding:34px;display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.music-panel h3{font-size:2rem;margin:8px 0}.music-panel p{color:var(--muted);margin:0}
-    .epk{background:linear-gradient(145deg,#17130c,#0b0b0b)}.epk-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}.epk-card{border:1px solid #514126;padding:28px;background:#ffffff05}.epk-card h3{color:var(--gold2);font-size:1.15rem;margin:0 0 14px}.epk-card p,.epk-card li{color:#bcb8b0;line-height:1.8}.epk-card ul{padding-left:20px;margin:8px 0}.epk-facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}.epk-fact{border-top:1px solid #514126;padding-top:12px}.epk-fact strong{display:block;color:#f6f3ec;margin-bottom:6px}.epk-fact span{color:#aaa;font-size:.9rem}
-    .social{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.social a{border-bottom:1px solid #6f592d;padding:0 0 8px;color:#ddd;font-size:.9rem}
+    .intro{max-width:620px;color:#c9c5bc;line-height:1.8;font-size:1.05rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid var(--gold);font-size:.75rem;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.btn.primary{background:var(--gold);color:#111}.btn:hover{background:var(--gold2);color:#111}
+    section{padding:95px 0}.section-title{font-size:clamp(2.5rem,6vw,4.5rem);margin:14px 0 28px;letter-spacing:-.05em}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-mark{min-height:380px;border:1px solid #6f592d;display:grid;place-items:center;background:linear-gradient(145deg,#211b10,#0c0c0c);color:var(--gold);font-size:clamp(5rem,15vw,11rem);font-weight:900;letter-spacing:-.1em}
+    .bodycopy{color:#bcb8b0;line-height:1.9}.genre{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.genre span{border:1px solid #5d4b2b;padding:9px 12px;color:var(--gold2);font-size:.72rem;letter-spacing:.06em}
+    .music{background:#111}.release-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.release{border:1px solid #40351f;padding:25px;background:#ffffff04;display:flex;flex-direction:column;min-height:225px}.release .number{color:var(--gold);font-size:.7rem;letter-spacing:.2em}.release h3{font-size:1.25rem;margin:18px 0 10px}.release p{color:var(--muted);line-height:1.6;font-size:.9rem;flex:1}.release a{color:var(--gold2);font-size:.78rem;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid #6f592d;padding-bottom:8px;align-self:flex-start}
+    .epk{background:linear-gradient(145deg,#17130c,#0b0b0b)}.epk-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.epk-card{border:1px solid #514126;padding:27px;background:#ffffff05}.epk-card h3{color:var(--gold2);font-size:1.08rem;margin:0 0 14px;letter-spacing:.04em}.epk-card p,.epk-card li{color:#bcb8b0;line-height:1.8;font-size:.94rem}.epk-card ul{padding-left:20px;margin:8px 0}.epk-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px}.epk-fact{border-top:1px solid #514126;padding-top:12px}.epk-fact strong{display:block;color:#f6f3ec;margin-bottom:6px;font-size:.88rem}.epk-fact span{color:#aaa;font-size:.88rem;line-height:1.5}
+    .portrait-placeholder{min-height:280px;border:1px dashed #8b713c;background:linear-gradient(145deg,#211b10,#0c0c0c);display:grid;place-items:center;text-align:center;padding:25px;color:var(--gold2)}.portrait-placeholder strong{display:block;font-size:1.1rem;margin-bottom:8px}.portrait-placeholder span{color:#aaa;font-size:.85rem;line-height:1.6}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.contact-item{border:1px solid #40351f;padding:22px}.contact-item small{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}.contact-item a{font-size:1rem;overflow-wrap:anywhere}.contact-item a:hover{color:var(--gold2)}
+    .social{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px}.social a{border-bottom:1px solid #6f592d;padding:0 0 8px;color:#ddd;font-size:.9rem}
     footer{border-top:1px solid #ffffff20;padding:30px 0;color:#85817a;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:700px){.navlinks{gap:12px;font-size:.66rem}.about-grid,.epk-grid{grid-template-columns:1fr;gap:35px}.hero{min-height:670px}.about-mark{min-height:220px}.epk-facts{grid-template-columns:1fr 1fr}section{padding:75px 0}}
+    @media(max-width:760px){.navlinks{gap:11px;font-size:.62rem;letter-spacing:.06em}.about-grid,.epk-grid{grid-template-columns:1fr;gap:30px}.release-grid{grid-template-columns:1fr}.hero{min-height:660px}.about-mark{min-height:230px}.epk-facts,.contact-grid{grid-template-columns:1fr 1fr}section{padding:72px 0}nav{min-height:72px}}
+    @media(max-width:420px){.brand{font-size:1.05rem}.navlinks{gap:8px;font-size:.57rem}.epk-facts,.contact-grid{grid-template-columns:1fr}.hero{padding-top:115px}}
   </style>
 </head>
 <body>
-  <header><div class="wrap"><nav><a class="brand" href="#home">ANTI<span>DOTE</span></a><div class="navlinks"><a href="#about">About</a><a href="#music">Music</a><a href="#epk">EPK</a><a href="#connect">Connect</a></div></nav></div></header>
+  <header><div class="wrap"><nav><a class="brand" href="#home">ANTI<span>DOTE</span></a><div class="navlinks"><a href="#about">About</a><a href="#music">Music</a><a href="#epk">EPK</a><a href="#connect">Contact</a></div></nav></div></header>
   <main>
     <section class="hero" id="home"><div class="wrap">
       <div class="eyebrow">Ghanaian Independent Artist</div>
       <h1>ANTI<span>DOTE</span></h1>
-      <p class="intro">Sound without borders. ANTIDOTE brings together Afrobeats, Hip-hop and Dancehall, creating music shaped by ambition, identity and the journey forward.</p>
-      <div class="actions"><a class="btn primary" href="#music">Explore the music</a><a class="btn" href="#connect">Follow the journey</a></div>
+      <p class="intro">More than one sound. No boundaries. ANTIDOTE is a versatile Ghanaian independent artist exploring Afrobeats, Hip-hop, Dancehall and more — creating music with individuality, energy and a global outlook.</p>
+      <div class="actions"><a class="btn primary" href="#music">Listen to the music</a><a class="btn" href="#connect">Booking & enquiries</a></div>
     </div></section>
     <section id="about"><div class="wrap about-grid">
       <div class="about-mark" aria-label="ANTIDOTE monogram">A.</div>
-      <div><div class="section-tag">The artist</div><h2 class="section-title">More than a sound.<br>It's a movement.</h2>
-      <p class="bodycopy">ANTIDOTE GH is an emerging Ghanaian independent artiste building a sound that moves between Afrobeats, Hip-hop and Dancehall. Driven by creativity and a global vision, ANTIDOTE is focused on connecting with listeners in Ghana and around the world.</p>
-      <div class="genre"><span>AFROBEATS</span><span>HIP-HOP</span><span>DANCEHALL</span></div></div>
+      <div><div class="section-tag">The artist</div><h2 class="section-title">More than one sound.<br>No boundaries.</h2>
+      <p class="bodycopy">ANTIDOTE is an emerging independent Ghanaian music artist whose greatest strength is versatility. Unrestricted by musical boundaries, he explores different sounds and styles, bringing creativity, originality and personal expression into his music.</p>
+      <p class="bodycopy">With influences across Afrobeats, Hip-hop, Dancehall, Gospel, Afropop, Afro-fusion, Drill, Highlife, R&B and Reggae, ANTIDOTE is building a musical identity that can evolve across genres and connect with different audiences. Rooted in Ghanaian culture and driven by international ambitions, he aims to take his sound beyond borders.</p>
+      <div class="genre"><span>AFROBEATS</span><span>HIP-HOP</span><span>DANCEHALL</span><span>GOSPEL</span><span>AFROPOP</span><span>AFRO-FUSION</span><span>DRILL</span><span>HIGHLIFE</span><span>R&B</span><span>REGGAE</span></div></div>
     </div></section>
     <section class="music" id="music"><div class="wrap"><div class="section-tag">Listen & discover</div><h2 class="section-title">The music.</h2>
-      <div class="music-panel"><div><div class="section-tag">Featured release</div><h3>On De Low</h3><p>ANTIDOTE — music from the journey.</p></div><span class="btn">More music coming soon</span></div>
-      <p class="bodycopy">Official streaming and video links will be added here as they are confirmed.</p>
+      <p class="bodycopy">Explore selected releases from ANTIDOTE GH. Tap a track to listen on Audiomack.</p>
+      <div class="release-grid">
+        <article class="release"><span class="number">RELEASE 01</span><h3>Heal the World</h3><p>A release from the ANTIDOTE GH catalogue.</p><a href="https://audiomack.com/antidotegh/song/heal-the-world?share-user-id=14695816" target="_blank" rel="noopener noreferrer">Listen on Audiomack ↗</a></article>
+        <article class="release"><span class="number">RELEASE 02</span><h3>Listen to the release</h3><p>Official Audiomack release. Track title to be confirmed and updated.</p><a href="https://audiomack.com/antidotegh/song/698fc23a58539?share-user-id=14695816" target="_blank" rel="noopener noreferrer">Listen on Audiomack ↗</a></article>
+        <article class="release"><span class="number">RELEASE 03</span><h3>On De Low (WYFL Freestyle)</h3><p>A freestyle release from ANTIDOTE GH.</p><a href="https://audiomack.com/antidotegh/song/on-de-low-wyfl-freestyle?share-user-id=14695816" target="_blank" rel="noopener noreferrer">Listen on Audiomack ↗</a></article>
+      </div>
     </div></section>
     <section class="epk" id="epk"><div class="wrap">
       <div class="section-tag">Electronic Press Kit</div><h2 class="section-title">ANTIDOTE GH.<br>Artist profile.</h2>
       <div class="epk-grid">
-        <div class="epk-card"><h3>Artist biography</h3>
-          <p>ANTIDOTE GH is an emerging independent artiste from Ghana, building a sound across Afrobeats, Hip-hop and Dancehall. With a creative identity shaped by ambition, self-expression and a global outlook, ANTIDOTE is working to connect Ghanaian music and listeners around the world.</p>
-          <p>His journey is centred on original music, artistic growth and taking his sound beyond borders. “On De Low” is one of the releases in his growing catalogue.</p>
+        <div class="epk-card"><h3>Official artist biography</h3>
+          <p>ANTIDOTE is an emerging independent Ghanaian music artist whose greatest strength is versatility. Unrestricted by musical boundaries, he explores different sounds and styles, bringing creativity, originality and personal expression into his music.</p>
+          <p>With influences across Afrobeats, Hip-hop, Dancehall, Gospel, Afropop, Afro-fusion, Drill, Highlife, R&B and Reggae, ANTIDOTE is building a musical identity that allows him to experiment, evolve and connect with different audiences.</p>
+          <p>Rooted in Ghanaian culture and driven by international ambitions, he believes music should have no boundaries. His vision is to create music that resonates with people from different backgrounds while representing Ghana on the global stage.</p>
+          <p><strong>ANTIDOTE GH — More than one sound. No boundaries.</strong></p>
         </div>
         <div class="epk-card"><h3>Artist at a glance</h3>
           <div class="epk-facts">
             <div class="epk-fact"><strong>Artist</strong><span>ANTIDOTE / ANTIDOTE GH</span></div>
-            <div class="epk-fact"><strong>Based in</strong><span>Ghana</span></div>
-            <div class="epk-fact"><strong>Genres</strong><span>Afrobeats · Hip-hop · Dancehall</span></div>
-            <div class="epk-fact"><strong>Featured release</strong><span>On De Low</span></div>
+            <div class="epk-fact"><strong>Origin</strong><span>Ghana</span></div>
+            <div class="epk-fact"><strong>Career status</strong><span>Independent artist</span></div>
+            <div class="epk-fact"><strong>Musical identity</strong><span>Versatile, multi-genre</span></div>
+            <div class="epk-fact"><strong>Releases linked</strong><span>3 Audiomack tracks</span></div>
+            <div class="epk-fact"><strong>Booking</strong><span>Open to enquiries</span></div>
           </div>
         </div>
-        <div class="epk-card"><h3>Music & artistic direction</h3>
-          <p>ANTIDOTE’s musical direction brings together the rhythm of Afrobeats, the expression of Hip-hop and the energy of Dancehall. The focus is on developing a distinct sound and building a lasting connection with audiences.</p>
+        <div class="epk-card"><h3>Genres & artistic direction</h3>
+          <p>ANTIDOTE's musical world spans Afrobeats, Hip-hop, Dancehall, Gospel, Afropop, Afro-fusion, Drill, Highlife, R&B and Reggae. His artistic direction is built around versatility — the freedom to explore different sounds while developing an identifiable voice of his own.</p>
+          <div class="genre"><span>AFROBEATS</span><span>HIP-HOP</span><span>DANCEHALL</span><span>GOSPEL</span><span>AFROPOP</span><span>AFRO-FUSION</span><span>DRILL</span><span>HIGHLIFE</span><span>R&B</span><span>REGGAE</span></div>
         </div>
-        <div class="epk-card"><h3>Official online presence</h3>
-          <ul><li>Instagram: @lord_antidote</li><li>TikTok: @lordantidote7</li><li>X: @antidotegh07</li></ul>
-          <p>For bookings, interviews and collaborations, please use the official contact details when published.</p>
+        <div class="epk-card"><h3>Artist portrait</h3>
+          <div class="portrait-placeholder"><div><strong>ANTIDOTE GH — Official Artist Photo</strong><span>Professional press photograph to be added.<br>Updated photo coming soon.</span></div></div>
+        </div>
+        <div class="epk-card"><h3>Music catalogue</h3>
+          <ul><li>Heal the World</li><li>Third Audiomack release — title to be confirmed</li><li>On De Low (WYFL Freestyle)</li></ul>
+          <p>Listen to the releases in the Music section above. Additional songs and projects can be added as they are officially released.</p>
+        </div>
+        <div class="epk-card"><h3>Management & professional enquiries</h3>
+          <p>ANTIDOTE is currently an independent artist. For bookings, performances, interviews, collaborations and other professional enquiries, please contact ANTIDOTE directly using the official details below.</p>
+          <p><strong>Management:</strong> Independent — ANTIDOTE GH</p>
         </div>
       </div>
     </div></section>
-    <section id="connect"><div class="wrap"><div class="section-tag">Stay connected</div><h2 class="section-title">Follow ANTIDOTE.</h2><p class="bodycopy">Be part of the journey. Follow the official pages for music, updates and new releases.</p>
-      <div class="social"><a href="https://www.instagram.com/lord_antidote/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@lordantidote7" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://x.com/antidotegh07" target="_blank" rel="noopener noreferrer">X ↗</a></div>
-      <p class="bodycopy">For bookings and professional enquiries, official contact details will be published here when available.</p>
+    <section id="connect"><div class="wrap"><div class="section-tag">Bookings & social media</div><h2 class="section-title">Connect with ANTIDOTE.</h2><p class="bodycopy">For bookings, performances, interviews, collaborations and professional enquiries, use the official contact details below.</p>
+      <div class="contact-grid">
+        <div class="contact-item"><small>Official booking email</small><a href="mailto:antidotemusic366@gmail.com">antidotemusic366@gmail.com</a></div>
+        <div class="contact-item"><small>Booking / WhatsApp</small><a href="https://wa.me/233541670704" target="_blank" rel="noopener noreferrer">+233 541 670 704</a></div>
+      </div>
+      <div class="social"><a href="https://www.instagram.com/lord_antidote/" target="_blank" rel="noopener noreferrer">Instagram @lord_antidote ↗</a><a href="https://www.tiktok.com/@lordantidote7" target="_blank" rel="noopener noreferrer">TikTok @lordantidote7 ↗</a><a href="https://x.com/antidotegh07" target="_blank" rel="noopener noreferrer">X @antidotegh07 ↗</a><a href="https://audiomack.com/antidotegh" target="_blank" rel="noopener noreferrer">Audiomack ↗</a></div>
     </div></section>
   </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> ANTIDOTE GH. All rights reserved.</span><span>EVERY SOUND HAS A STORY.</span></div></footer>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> ANTIDOTE GH. All rights reserved.</span><span>MORE THAN ONE SOUND. NO BOUNDARIES.</span></div></footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
