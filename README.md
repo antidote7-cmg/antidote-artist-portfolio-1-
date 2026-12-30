@@ -47,6 +47,12 @@ For a local web server, run `python -m http.server 8000` from the repository fol
 └── README.md
 ```
 
+## Licence and rights
+
+The original website source code in `index.html`, `assets/css/styles.css` and `assets/js/main.js` is released under the MIT License. See [LICENSE](LICENSE) for the full terms.
+
+The MIT License does **not** cover the ANTIDOTE or ANTIDOTE GH names, brand identity, trademarks, music, sound recordings, lyrics, photographs, logos, promotional artwork, or other creative assets. Those materials are excluded; all rights remain with their respective rights holders. Do not assume permission to reuse them because this repository is public.
+
 ## Content and accuracy
 
 This project is an artist portfolio, not a music streaming service. Music links open the artist's Audiomack pages. The artist portrait is a placeholder until an approved press photo is supplied. Any release whose title has not been confirmed is labelled accordingly rather than guessed.
