@@ -6,35 +6,10 @@
   <meta name="theme-color" content="#090909">
   <meta name="description" content="ANTIDOTE GH — Ghanaian independent artist. Explore the music, artist biography, genres and booking information.">
   <title>ANTIDOTE GH | Official Artist Website</title>
-  <style>
-    :root{--gold:#d6ad55;--gold2:#f0d58e;--ink:#090909;--muted:#aaa;--panel:#12110e}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--ink);color:#f6f3ec;font-family:Arial,Helvetica,sans-serif}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
-    header{position:absolute;top:0;left:0;width:100%;z-index:2;border-bottom:1px solid #ffffff20}
-    nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:900;letter-spacing:.16em;white-space:nowrap}.brand span{color:var(--gold)}
-    .navlinks{display:flex;gap:25px;font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#ddd}.navlinks a:hover,.social a:hover{color:var(--gold)}
-    .hero{min-height:740px;display:grid;align-items:center;padding:130px 0 90px;background:radial-gradient(ellipse at 75% 45%,#5a421c55 0,transparent 40%),linear-gradient(115deg,#080808 45%,#17130c 100%);position:relative;overflow:hidden}
-    .hero:after{content:"A";position:absolute;right:4%;bottom:-.28em;font-size:clamp(22rem,55vw,48rem);font-weight:900;line-height:1;color:#ffffff08;pointer-events:none}
-    .eyebrow,.section-tag{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;font-weight:bold}
-    h1{font-size:clamp(4rem,12vw,9.5rem);line-height:.82;letter-spacing:-.07em;margin:25px 0 24px;font-weight:900}
-    h1 span{display:block;color:var(--gold);letter-spacing:-.055em}
-    .intro{max-width:620px;color:#c9c5bc;line-height:1.8;font-size:1.05rem}
-    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid var(--gold);font-size:.75rem;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;transition:.2s}.btn.primary{background:var(--gold);color:#111}.btn:hover{background:var(--gold2);color:#111}
-    section{padding:95px 0}.section-title{font-size:clamp(2.5rem,6vw,4.5rem);margin:14px 0 28px;letter-spacing:-.05em}
-    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-mark{min-height:380px;border:1px solid #6f592d;display:grid;place-items:center;background:linear-gradient(145deg,#211b10,#0c0c0c);color:var(--gold);font-size:clamp(5rem,15vw,11rem);font-weight:900;letter-spacing:-.1em}
-    .bodycopy{color:#bcb8b0;line-height:1.9}.genre{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.genre span{border:1px solid #5d4b2b;padding:9px 12px;color:var(--gold2);font-size:.72rem;letter-spacing:.06em}
-    .music{background:#111}.release-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.release{border:1px solid #40351f;padding:25px;background:#ffffff04;display:flex;flex-direction:column;min-height:225px}.release .number{color:var(--gold);font-size:.7rem;letter-spacing:.2em}.release h3{font-size:1.25rem;margin:18px 0 10px}.release p{color:var(--muted);line-height:1.6;font-size:.9rem;flex:1}.release a{color:var(--gold2);font-size:.78rem;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid #6f592d;padding-bottom:8px;align-self:flex-start}
-    .epk{background:linear-gradient(145deg,#17130c,#0b0b0b)}.epk-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.epk-card{border:1px solid #514126;padding:27px;background:#ffffff05}.epk-card h3{color:var(--gold2);font-size:1.08rem;margin:0 0 14px;letter-spacing:.04em}.epk-card p,.epk-card li{color:#bcb8b0;line-height:1.8;font-size:.94rem}.epk-card ul{padding-left:20px;margin:8px 0}.epk-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px}.epk-fact{border-top:1px solid #514126;padding-top:12px}.epk-fact strong{display:block;color:#f6f3ec;margin-bottom:6px;font-size:.88rem}.epk-fact span{color:#aaa;font-size:.88rem;line-height:1.5}
-    .portrait-placeholder{min-height:280px;border:1px dashed #8b713c;background:linear-gradient(145deg,#211b10,#0c0c0c);display:grid;place-items:center;text-align:center;padding:25px;color:var(--gold2)}.portrait-placeholder strong{display:block;font-size:1.1rem;margin-bottom:8px}.portrait-placeholder span{color:#aaa;font-size:.85rem;line-height:1.6}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.contact-item{border:1px solid #40351f;padding:22px}.contact-item small{display:block;color:var(--gold);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}.contact-item a{font-size:1rem;overflow-wrap:anywhere}.contact-item a:hover{color:var(--gold2)}
-    .social{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px}.social a{border-bottom:1px solid #6f592d;padding:0 0 8px;color:#ddd;font-size:.9rem}
-    footer{border-top:1px solid #ffffff20;padding:30px 0;color:#85817a;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:760px){.navlinks{gap:11px;font-size:.62rem;letter-spacing:.06em}.about-grid,.epk-grid{grid-template-columns:1fr;gap:30px}.release-grid{grid-template-columns:1fr}.hero{min-height:660px}.about-mark{min-height:230px}.epk-facts,.contact-grid{grid-template-columns:1fr 1fr}section{padding:72px 0}nav{min-height:72px}}
-    @media(max-width:420px){.brand{font-size:1.05rem}.navlinks{gap:8px;font-size:.57rem}.epk-facts,.contact-grid{grid-template-columns:1fr}.hero{padding-top:115px}}
-  </style>
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <header><div class="wrap"><nav><a class="brand" href="#home">ANTI<span>DOTE</span></a><div class="navlinks"><a href="#about">About</a><a href="#music">Music</a><a href="#epk">EPK</a><a href="#connect">Contact</a></div></nav></div></header>
+  <header><div class="wrap"><nav><a class="brand" href="#home">ANTI<span>DOTE</span></a><button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">Menu</button><div class="navlinks" id="primary-navigation"><a href="#about">About</a><a href="#music">Music</a><a href="#epk">EPK</a><a href="#connect">Contact</a></div></nav></div></header>
   <main>
     <section class="hero" id="home"><div class="wrap">
       <div class="eyebrow">Ghanaian Independent Artist</div>
@@ -102,6 +77,6 @@
     </div></section>
   </main>
   <footer><div class="wrap foot"><span>© <span id="year"></span> ANTIDOTE GH. All rights reserved.</span><span>MORE THAN ONE SOUND. NO BOUNDARIES.</span></div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
