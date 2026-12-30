@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antidote7-cmg.github.io/antidote-artist-portfolio-1-/sitemap.xml
